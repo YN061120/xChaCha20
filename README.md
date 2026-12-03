@@ -72,7 +72,7 @@ and is skipped unless you run `pip install pycryptodome cryptography`.
 
 Order of use: `data_utils` + `bitwise` -> `quarter_round` -> `rounds` -> `hchacha20` -> `chacha20` -> `xchacha20` -> `main`.
 
-## 6. How it works in 6 lines (good for the presentation)
+## 6. How it works in 6 lines
 
 1. Key (32 bytes) and nonce (24 bytes) come in.
 2. The key and the **first 16 bytes** of the nonce go into **HChaCha20**, which gives a new 32-byte **subkey**.
